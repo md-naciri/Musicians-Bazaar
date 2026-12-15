@@ -32,9 +32,9 @@ return [
     ],
 
     'facebook' => [
-        'client_id' => '1668329183616426',
-        'client_secret' => '790cbbd1a984738db4686a13f077c760',
-        'redirect' => 'http://localhost:8000/auth/facebook/back',
+        'client_id' => env('FACEBOOK_CLIENT_ID'),
+        'client_secret' => env('FACEBOOK_CLIENT_SECRET'),
+        'redirect' => env('FACEBOOK_REDIRECT_URI', 'http://localhost:8000/auth/facebook/back'),
     ],
 
     'stripe' => [
