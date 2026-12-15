@@ -9,7 +9,7 @@
 
 ## Execution
 
-- Clone the repository to your local machine using the command git clone https://github.com/your-username/musicians-bazaar.git.
+- Clone the repository to your local machine using the command git clone https://github.com/md-naciri/Musicians-Bazaar.git.
 - Make sure you have Composer and Node.js installed on your machine.
 - In the root directory of the project, run ```composer install``` to install the PHP dependencies.
 - Copy the .env.example file to a new file called .env by running the command ```cp .env.example .env``` (on Unix-based systems) or ```copy .env.example .env``` (on Windows).
